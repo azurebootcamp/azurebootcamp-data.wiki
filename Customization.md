@@ -1,6 +1,6 @@
 # Introduction
 
-This repository is to store the data used for [Azure Bootcamp 2016](http://https://github.com/punitganshani/azurebootcamp) template website designed by [Punit Ganshani](http://www.ganshani.com)
+This repository is to store the data used for [Azure Bootcamp 2016](https://github.com/punitganshani/azurebootcamp) template website designed by [Punit Ganshani](http://www.ganshani.com)
 
 # Getting Started
 
@@ -165,6 +165,8 @@ There are different parts of `data.json` file.
 
 ```
 
+Submit the pull request. Once pull request is accepted, you can browse your website like below (for this example)
 
+[http://azurebootcamp2016.azurewebsites.net/United States](http://azurebootcamp2016.azurewebsites.net/United States)
 
-
+That's it!
