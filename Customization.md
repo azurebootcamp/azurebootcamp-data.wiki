@@ -14,7 +14,7 @@ You need to create a new pull request and change the files as mentioned below.
 
 Edit the file in the location `/2016/index.json` to add your location
 
-For example, you want to add location `United States` and `index.json` appears like 
+For example, you want to add location `United-States` and `index.json` appears like 
 
 ```
 {
@@ -31,7 +31,7 @@ After alteration, it should look like,
 {
   "Locations": [
     "Singapore",
-    "United States",
+    "United-States",
     "Demo"
   ]
 }
@@ -41,9 +41,9 @@ After alteration, it should look like,
 
 For same example (i.e. `United States`), you need to create a folder at location `/2016/locations` so the new path for `United States` will be
 
- `/2016/locations/United States` 
+ `/2016/locations/United-States` 
 
-Now, copy the `data.json` from `/2016/locations/demo/data.json` to `/2016/locations/United States/data.json` 
+Now, copy the `data.json` from `/2016/locations/demo/data.json` to `/2016/locations/United-States/data.json` 
 
 ## Alter data.json as per your event
 
@@ -165,8 +165,4 @@ There are different parts of `data.json` file.
 
 ```
 
-Submit the pull request. Once pull request is accepted, you can browse your website like below (for this example)
-
-[http://azurebootcamp2016.azurewebsites.net/United States](http://azurebootcamp2016.azurewebsites.net/United States)
-
-That's it!
+Submit the pull request. Once pull request is accepted, your data will be visible on your configured site
