@@ -10,7 +10,7 @@ To use this template for your location, you need to follow following steps
 
 You need to create a new pull request and change the files as mentioned below.
 
-## Change index.json file
+## Change index.json file (for Mobile App)
 
 Edit the file in the location `/2016/index.json` to add your location
 
@@ -37,7 +37,7 @@ After alteration, it should look like,
 }
 ```
 
-## Create a folder and data.json file
+## Create a folder and data.json file (for Website)
 
 For same example (i.e. `United States`), you need to create a folder at location `/2016/locations` so the new path for `United States` will be
 
