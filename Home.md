@@ -6,9 +6,9 @@ With steps mentioned in this wiki, you can create your Azure Bootcamp website in
 
 ## Steps to get started
 
-- [Download the **Website Template** from the website](http://wp.me/pbr62-RK)
-- [Upload the template to Azure Bootcamp](https://azure.microsoft.com/en-us/documentation/articles/web-sites-deploy/)
-- [Add location setting to your website]()
+- [Download the **Website Template**](http://wp.me/pbr62-RK)
+- [Upload the template to Azure Web App](https://azure.microsoft.com/en-us/documentation/articles/web-sites-deploy/)
+- [Add location setting to Azure Web App](Azure Web App Configuration)
 - [Configure your site agenda, speakers, location, sponsors, etc](https://github.com/punitganshani/azurebootcamp-data/wiki/Customization)
 
 Optional:
