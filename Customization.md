@@ -4,7 +4,9 @@ This repository is to store the data used for [Azure Bootcamp 2016](https://gith
 
 # Getting Started
 
-To use this template for your location, you need to follow following steps
+To use this template for your location, you need to follow following steps.
+
+For example, you want to add location for city `California` in `United States` then your unique folder name through out the steps mentioned below should be like **califoria-united-states**
 
 ## New Pull Request
 
@@ -12,15 +14,26 @@ You need to create a new pull request and change the files as mentioned below.
 
 ## Change index.json file (for Mobile App)
 
+You can skip this step if you don't want your location to appear on Mobile App (work in progress).
 Edit the file in the location `/2016/index.json` to add your location
 
-For example, you want to add location `United-States` and `index.json` appears like 
+  and `index.json` appears like 
 
 ```
 {
   "Locations": [
-    "Singapore",
-    "Demo"
+    { 
+        "Name":"Singapore",
+        "Folder":"Singapore",
+        "WebsiteUrl":"http://sg-azurebootcamp.azurewebsites.net", 
+        "Show": true
+    },
+    { 
+        "Name":"Demo Site",
+        "Folder":"Demo",
+        "WebsiteUrl":"http://demo-azurebootcamp.azurewebsites.net",
+        "Show": false
+    }
   ]
 }
 ```
@@ -30,20 +43,35 @@ After alteration, it should look like,
 ```
 {
   "Locations": [
-    "Singapore",
-    "United-States",
-    "Demo"
+    { 
+        "Name":"Singapore",
+        "Folder":"Singapore",
+        "WebsiteUrl":"http://sg-azurebootcamp.azurewebsites.net", 
+        "Show": true
+    },
+    { 
+        "Name":"Demo Site",
+        "Folder":"Demo",
+        "WebsiteUrl":"http://demo-azurebootcamp.azurewebsites.net",
+        "Show": false
+    },
+    { 
+        "Name":"California (United States)",
+        "Folder":"califoria-united-states",
+        "WebsiteUrl":"http://yourbootcampsite.com",
+        "Show": true
+    }
   ]
 }
 ```
 
 ## Create a folder and data.json file (for Website)
 
-For same example (i.e. `United States`), you need to create a folder at location `/2016/locations` so the new path for `United States` will be
+Next, you need to create a folder at location `/2016/locations` so the new path for `United States` will be
 
- `/2016/locations/United-States` 
+ `/2016/locations/califoria-united-states` 
 
-Now, copy the `data.json` from `/2016/locations/demo/data.json` to `/2016/locations/United-States/data.json` 
+Now, copy the `data.json` from `/2016/locations/demo/data.json` to `/2016/locations/califoria-united-states/data.json` 
 
 ## Alter data.json as per your event
 
@@ -88,14 +116,14 @@ There are different parts of `data.json` file.
     {
       "Name": "Contact1",
       "Social": {
-        "Website": "www.zsquad.in",
+        "Website": "http://www.zsquad.in",
         "Email": "something@somewhere.com"
       }
     },
     {
       "Name": "Contact2",
       "Social": {
-        "Website": "www.ganshani.com",
+        "Website": "http://www.ganshani.com",
         "Email": "something@somewhere.com"
       }
     }
@@ -110,7 +138,7 @@ There are different parts of `data.json` file.
     {
       "Name": "Microsoft",
       "Image": "http://globalazurebootcampsg.azurewebsites.net/assets/img/sponsors/msft.png",
-      "Link": "www.microsoft.com"
+      "Link": "http://www.microsoft.com"
     }
   ]
 ```
@@ -142,8 +170,8 @@ There are different parts of `data.json` file.
             "ImageUrl": "https://www.marketingtechblog.com/wp-content/uploads/2011/06/dilbert.gif",
             "Description": "I know this author",
             "Social": {
-              "Twitter": "www.twitter.com/Dilbert",
-              "Website": "www.Dilbert.com"
+              "Twitter": "http://www.twitter.com/Dilbert",
+              "Website": "http://www.Dilbert.com"
             }
           }
         },
@@ -155,8 +183,8 @@ There are different parts of `data.json` file.
             "ImageUrl": "",
             "Description": "I know this author",
             "Social": {
-              "Twitter": "www.twitter.com/Mickey",
-              "Website": "www.Mickey.com"
+              "Twitter": "http://www.twitter.com/Mickey",
+              "Website": "http://www.Mickey.com"
             }
           }
         }
